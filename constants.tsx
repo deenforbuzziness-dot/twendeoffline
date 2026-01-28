@@ -9,7 +9,7 @@ export const DESTINATIONS: Destination[] = [
     location: 'Nandi Escarpment',
     price: 'KES 900',
     rating: 4.9,
-    imageUrl: 'images/waterfall.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1657658153289-1787d79d89b3?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2F0ZXJmYWxsJTIwaW4lMjBhZnJpY2F8ZW58MHx8MHx8fDA%3D',
   },
   {
     id: '2',
@@ -17,7 +17,7 @@ export const DESTINATIONS: Destination[] = [
     location: 'Highland Ridge',
     price: 'KES 0.00',
     rating: 4.8,
-    imageUrl: 'Images/Forest.jpg',
+    imageUrl: 'https://images.unsplash.com/photo-1515657834497-26509e295154?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Z3JvdXAlMjBvZiUyMGZyaWVuZHMlMjBvdXRzaWRlJTIwaW4lMjBrZW55YXxlbnwwfHwwfHx8MA%3D%3D',
   },
   {
     id: '3',
@@ -25,20 +25,20 @@ export const DESTINATIONS: Destination[] = [
     location: 'The Great Rift',
     price: 'KES 0.00',
     rating: 5.0,
-    imageUrl: 'Images/deer.jpg',
+    imageUrl: 'https://images.pexels.com/photos/3874511/pexels-photo-3874511.jpeg',
   }
 ];
 
 export const STATS: Stat[] = [
-  { value: '5K+', label: 'Happy Explorers' },
+  { value: '50+', label: 'Happy Explorers' },
   { value: '42', label: 'Hidden Gems' },
   { value: '98%', label: 'Safety Record' },
 ];
 
 export const TESTIMONIALS: TestimonialAvatar[] = [
-  { id: 't1', imageUrl: 'Images/face 1.jpg' },
-  { id: 't2', imageUrl: 'Images/face 3.jpg' },
-  { id: 't3', imageUrl: 'Images/face 2.jpg' },
+  { id: 't1', imageUrl: 'https://images.unsplash.com/photo-1712782516526-5ca388b8cf78?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGtlbnlhbiUyMGdpcmwlMjBzbWlsZXMlMjBvdXNpZGV8ZW58MHx8MHx8fDA%3D' },
+  { id: 't2', imageUrl: 'https://images.unsplash.com/photo-1710115529093-1188449565f4?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c21pbGVzJTIwb3Vkb29ycyUyMGluJTIwYWZyaWNhfGVufDB8fDB8fHww' },
+  { id: 't3', imageUrl: 'https://images.unsplash.com/photo-1739511833053-49d41628f2fa?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D' },
 ];
 
 export const WHATSAPP_NUMBER = '254716357721';
